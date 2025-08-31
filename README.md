@@ -1,5 +1,5 @@
 # MERN Stack Dashboard
-
+video link :- https://drive.google.com/file/d/138KRvecTfTyubA48087hohp8lSIWBXOb/view?usp=sharing
 A comprehensive, scalable dashboard application built with the MERN stack (MongoDB, Express.js, React.js, Node.js) featuring interactive data visualizations, Google OAuth authentication, and innovative UI/UX features.
 
 ## 🚀 Features
@@ -151,3 +151,4 @@ This project is licensed under the MIT License.
 ## 🆘 Support
 
 For support, please open an issue in the GitHub repository or contact the development team.
+
